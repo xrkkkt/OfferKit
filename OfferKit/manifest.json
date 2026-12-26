@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "面搭子 · 牛客面经助手",
+  "version": "1.0.0",
+  "description": "按需从牛客搜索结果中筛选面经，生成个人知识卡。",
+  "permissions": [
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://www.nowcoder.com/*"
+  ],
+  "optional_host_permissions": [
+    "https://api.deepseek.com/*"
+  ],
+  "action": {
+    "default_title": "打开面搭子"
+  },
+  "background": {
+    "service_worker": "open.js"
+  },
+  "sandbox": {
+    "pages": [
+      "study.html"
+    ]
+  },
+  "content_security_policy": {
+    "sandbox": "sandbox allow-scripts allow-popups allow-popups-to-escape-sandbox allow-modals allow-downloads; default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none';"
+  }
+}
